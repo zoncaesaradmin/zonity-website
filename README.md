@@ -52,6 +52,23 @@ make serve
 
 Binds to all interfaces (`0.0.0.0:8000`), so you can open `http://localhost:8000` on this machine, or `http://<your-LAN-IP>:8000` from a phone on the same Wi‑Fi. The serve target prints the LAN URL when it starts.
 
+## Publish a developer kit
+
+Check out the `appliance-code` revision you want to distribute in the adjacent
+`../appliance-code` directory. Install its kit build dependencies with Node.js
+22 or newer, then stage a new version from the website checkout.
+
+```sh
+npm ci --prefix ../appliance-code/services/controlplane-ui
+make stage-app-kit KIT_VERSION=1.0.0
+```
+
+The target uses `shasum` to stage the archive and checksum under
+`downloads/zon-app-kit/1.0.0/`. For each update, choose a new version directory
+and update the links and version on `developers/index.html`. Commit the page and
+both files in the website PR and record the `appliance-code` commit in the PR
+description. The normal Cloudflare deploy publishes the reviewed files.
+
 ## Improvements backlog
 
 Incremental next work (visual clarity, less prose, hygiene) is tracked in [`IMPROVEMENTS.md`](IMPROVEMENTS.md). Work through steps over multiple sessions; do not treat it as a single ship.
