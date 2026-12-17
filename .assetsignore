@@ -3,4 +3,4 @@ IMPROVEMENTS.md
 Makefile
 .gitignore
 wrangler.jsonc
-brand/
+/brand/
