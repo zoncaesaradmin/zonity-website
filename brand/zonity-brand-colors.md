@@ -1,8 +1,8 @@
-# Zonited — Brand Color System
+# Zonity — Brand Color System
 
 **Status:** Proposed final palette, pending visual review and production testing  
 **Version:** 1.0 · 23 November 2026  
-**Scope:** Zonited.com website, member experience, Zonity Admin Portal, Vendor Portal, pitch decks, print, merchandise and signage.  
+**Scope:** Zonity.in website, member experience, Zonity Admin Portal, Vendor Portal, pitch decks, print, merchandise and signage.  
 **Logo:** Not finalized. This document specifies colors, not logo geometry.
 
 ## Brand direction
@@ -48,7 +48,7 @@ Semantic colors are functional, not new logo colors. Do not use Burgundy as an e
 5. Do not use amber as a primary brand color. Use it sparingly, mostly in illustration; warnings should use dedicated semantic colors.
 6. Produce monochrome, dark-background and light-background versions of the future logo; do not require all three brand colors in every rendering.
 7. For T-shirts, test cream fabric with Burgundy print and burgundy fabric with white print. For outdoor signage, test real-world material, light and print proofs before approval.
-8. Keep the word **Zonited** for the platform and **Zonity** for an individual geo-mapped community. Colors do not encode user role or Zonity membership.
+8. Use the word **Zonity** for the platform and for an individual geo-mapped community. Colors do not encode user role or Zonity membership.
 
 ## Contrast checks (WCAG normal-text target >= 4.5:1)
 

@@ -1,4 +1,4 @@
-# Zonited Website
+# Zonity Website
 
 Static visual gateway for Zonity (`zonity.in`), deployed as a Cloudflare Worker.
 
@@ -16,7 +16,7 @@ The marketing site is **not** the product app. It explains the idea briefly, sho
 
 Source-of-truth brand files live under [`brand/`](brand/):
 
-- [`brand/zonited-brand-colors.md`](brand/zonited-brand-colors.md) — colour palette and usage rules
+- [`brand/zonity-brand-colors.md`](brand/zonity-brand-colors.md) — colour palette and usage rules
 - [`brand/logos/`](brand/logos/) — circular and square logo masters
 - [`brand/diagrams/`](brand/diagrams/) — Zonity concept diagrams
 
@@ -24,8 +24,8 @@ Web-served copies:
 
 | Use | Path |
 |---|---|
-| Header / seal mark | `assets/brand/zon-mark-sm.png` (512px web); master `zon-mark.png` |
-| Wordmark | `assets/brand/zonited-wordmark.png` (from square logo) |
+| Header / seal mark | `assets/brand/zon-symbol-sm.png` (512px, from `~/zonity/logos/Symbol_Circle.png`) |
+| Wordmark | `assets/brand/zonity-wordmark.png` |
 | Favicons | `assets/brand/favicon-16.png`, `favicon-32.png` |
 | OG / Twitter share | `assets/brand/og-share.jpg` (1200×630) |
 | Zonity diagram | `assets/zonity-diagram.webp` (+ `.jpg` fallback) |
@@ -58,10 +58,10 @@ Incremental next work (visual clarity, less prose, hygiene) is tracked in [`IMPR
 
 ## Site direction
 
-- Single homepage: Zonited intro → WhatsApp tiles → How it works (Zonity) → Services map.
+- Single homepage: Zonity intro → WhatsApp tiles → How it works → Services map.
 - Primary exits: two WhatsApp tiles — **Join a Zonity** and **Become a provider**.
 - Services section: **Services you may use or offer** — Within your Zonity; From providers outside your Zonity; Across Zonities on the platform.
-- **Zonited** = platform; **Zonity** = community experience.
+- Zonity is the platform and the community.
 
 WhatsApp prefilled messages:
 

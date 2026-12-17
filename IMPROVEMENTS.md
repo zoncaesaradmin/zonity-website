@@ -1,4 +1,4 @@
-# Zonited website — improvements backlog
+# Zonity website — improvements backlog
 
 Living backlog for the static gateway (`zonity.in`). Work through items in **bits and pieces**; do not try to finish everything in one pass.
 
@@ -177,7 +177,7 @@ Steps 1–7 are closed. Keep only low-impact wins that help UX without redesign,
 |---|---|
 | 2025–2026 (ongoing) | Gateway Option A; dual WA CTAs; services chips + tips; mobile tap + viewport-clamped tip; family leads removed; `i` icons removed; explore folded in; `make serve` on `0.0.0.0` |
 | 2026-11-25 | Benefit-first hero: neighborhood board image (~320KB), wordmark, tagline “Everything you need, around you.”, slim WA CTAs; definition band removed from first viewport; Zonity stays below |
-| 2026-11-25 | Moved “What is Zonited?” platform copy to `#about` before footer; About nav link |
+| 2026-11-25 | Moved “What is Zonity?” platform copy to `#about` before footer; About nav link |
 | 2026-11-25 | Benefit hero finalized: `assets/hero/neighborhood-board.jpg` (painterly colony + apartments; iteration options folder removed) |
 | 2026-11-25 | About section: commercial/industrial board under definition (`assets/hero/commercial-board.jpg`) |
 | 2026-11-25 | Step 1: How it works copy diet — eyebrow + heading only; removed three-part Zonity band and figcaption so the diagram leads |

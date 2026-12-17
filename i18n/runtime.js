@@ -3,7 +3,7 @@
  * Requires i18n/strings.js first.
  */
 (function (global) {
-  var I = global.ZonitedI18n;
+  var I = global.ZonityI18n;
   if (!I || !I.STRINGS) return;
 
   function t(key, lang) {

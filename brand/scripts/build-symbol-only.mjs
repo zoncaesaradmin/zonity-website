@@ -14,9 +14,9 @@
  * Usage (from repo root):
  *   node brand/scripts/build-symbol-only.mjs
  *
- * Reads:  ~/zonited/logos/Zonited_Logo_{Circle,Square}.png
- * Writes: ~/zonited/logos/Zonited_Symbol_{Circle,Square}.png
- *         brand/logos/Zonited_Symbol_{Circle,Square}.png
+ * Current website symbol: ~/zonity/logos/Symbol_Circle.png (no location pin).
+ * This script removes that pin from older full lockups. Those lockup
+ * filenames are no longer in this repo.
  */
 import sharp from 'sharp';
 import { writeFileSync, mkdirSync } from 'node:fs';
@@ -26,7 +26,7 @@ import { fileURLToPath } from 'node:url';
 
 const __dirname = dirname(fileURLToPath(import.meta.url));
 const REPO_BRAND_LOGOS = join(__dirname, '..', 'logos');
-const HOME_LOGOS = join(homedir(), 'zonited', 'logos');
+const HOME_LOGOS = join(homedir(), 'zonity', 'logos');
 const FILL = 0.72;
 
 const lum = (r, g, b) => 0.299 * r + 0.587 * g + 0.114 * b;
@@ -39,19 +39,19 @@ const paintBg = (buf, i, bg) => {
 
 const TARGETS = [
   {
-    src: join(HOME_LOGOS, 'Zonited_Logo_Circle.png'),
+    src: join(HOME_LOGOS, 'Zonity_Logo_Circle.png'),
     outs: [
-      join(HOME_LOGOS, 'Zonited_Symbol_Circle.png'),
-      join(REPO_BRAND_LOGOS, 'Zonited_Symbol_Circle.png'),
+      join(HOME_LOGOS, 'Zonity_Symbol_Circle.png'),
+      join(REPO_BRAND_LOGOS, 'Zonity_Symbol_Circle.png'),
     ],
     label: 'circle',
     circular: true,
   },
   {
-    src: join(HOME_LOGOS, 'Zonited_Logo_Square.png'),
+    src: join(HOME_LOGOS, 'Zonity_Logo_Square.png'),
     outs: [
-      join(HOME_LOGOS, 'Zonited_Symbol_Square.png'),
-      join(REPO_BRAND_LOGOS, 'Zonited_Symbol_Square.png'),
+      join(HOME_LOGOS, 'Zonity_Symbol_Square.png'),
+      join(REPO_BRAND_LOGOS, 'Zonity_Symbol_Square.png'),
     ],
     label: 'square',
     circular: false,

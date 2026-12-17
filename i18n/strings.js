@@ -1,7 +1,7 @@
 /**
  * Homepage copy — English, Telugu, Kannada side by side.
- * Brand script: Zonity → జోనిటి / ಜೋನಿಟಿ; Zonited Latin on titles/logo/headings,
- * జొనైటెడ్ / ಜೊನೈಟೆಡ್ in body copy. Kannada kn: follows Telugu wording where parallel.
+ * Brand script: Zonity stays Latin on titles; జోనిటి / ಜೋನಿಟಿ in body copy.
+ * Kannada kn: follows Telugu wording where parallel.
  * Experts: edit only the te: / kn: values (natural wording, not literal translation).
  * Add a language later: new field on each key + a LOCALES row.
  */
@@ -9,25 +9,25 @@
   var WA = "https://wa.me/918310880446?text=";
   var WA_PROVIDER = "https://wa.me/919652735159?text=";
 
-  global.ZonitedI18n = global.ZonitedI18n || {};
-  global.ZonitedI18n.STORAGE_KEY = "zonited-lang";
-  global.ZonitedI18n.DEFAULT_LANG = "en";
-  global.ZonitedI18n.WA_PREFIX = WA;
-  global.ZonitedI18n.WA_PROVIDER_PREFIX = WA_PROVIDER;
+  global.ZonityI18n = global.ZonityI18n || {};
+  global.ZonityI18n.STORAGE_KEY = "zonity-lang";
+  global.ZonityI18n.DEFAULT_LANG = "en";
+  global.ZonityI18n.WA_PREFIX = WA;
+  global.ZonityI18n.WA_PROVIDER_PREFIX = WA_PROVIDER;
 
   // Order by language code (en, kn, te) — stable, neutral default for the select.
   // short = closed topbar chip (native script / 3-unit form); label = open menu name
-  global.ZonitedI18n.LOCALES = [
+  global.ZonityI18n.LOCALES = [
     { code: "en", label: "English", short: "ENG" },
     { code: "kn", label: "ಕನ್ನಡ", short: "ಕನ್ನಡ" },
     { code: "te", label: "తెలుగు", short: "తెలుగు" },
   ];
 
-  global.ZonitedI18n.STRINGS = {
+  global.ZonityI18n.STRINGS = {
     "meta.title": {
-      en: "Zonited | Everything you need, around you",
-      te: "Zonited | మీకు కావాల్సినవన్నీ మీ దగ్గరకే",
-      kn: "Zonited | ನಿಮಗೆ ಬೇಕಾದದ್ದೆಲ್ಲ ನಿಮ್ಮ ಹತ್ತಿರಕ್ಕೇ",
+      en: "Zonity | Everything you need, around you",
+      te: "Zonity | మీకు కావాల్సినవన్నీ మీ దగ్గరకే",
+      kn: "Zonity | ನಿಮಗೆ ಬೇಕಾದದ್ದೆಲ್ಲ ನಿಮ್ಮ ಹತ್ತಿರಕ್ಕೇ",
     },
     "meta.description": {
       en: "Simplify neighborhood life — local services and shared workflows, in one community.",
@@ -35,9 +35,9 @@
       kn: "ನೀವಿರುವ ಜಾಗಕ್ಕೇ ನಿಮಗೆ ಬೇಕಾದ ಎಲ್ಲವೂ ಸುಲಭವಾಗಿ, ಹತ್ತಿರದಲ್ಲಿ.",
     },
     "meta.ogImageAlt": {
-      en: "Zonited — everything you need, around you",
-      te: "Zonited — మీకు కావాల్సినవన్నీ మీ దగ్గరకే",
-      kn: "Zonited — ನಿಮಗೆ ಬೇಕಾದದ್ದೆಲ್ಲ ನಿಮ್ಮ ಹತ್ತಿರಕ್ಕೇ",
+      en: "Zonity — everything you need, around you",
+      te: "Zonity — మీకు కావాల్సినవన్నీ మీ దగ్గరకే",
+      kn: "Zonity — ನಿಮಗೆ ಬೇಕಾದದ್ದೆಲ್ಲ ನಿಮ್ಮ ಹತ್ತಿರಕ್ಕೇ",
     },
 
     "a11y.skip": {
@@ -46,9 +46,9 @@
       kn: "ಮುಖ್ಯ ವಿಷಯಕ್ಕೆ ಹೋಗಿ",
     },
     "a11y.brandHome": {
-      en: "Zonited home",
-      te: "Zonited హోమ్",
-      kn: "Zonited ಹೋಮ್",
+      en: "Zonity home",
+      te: "Zonity హోమ్",
+      kn: "Zonity ಹೋಮ್",
     },
     "a11y.primaryNav": {
       en: "Primary",
@@ -61,9 +61,9 @@
       kn: "WhatsAppನಲ್ಲಿ ಪ್ರಾರಂಭಿಸಿ",
     },
     "a11y.aboutBand": {
-      en: "What Zonited and a Zonity are",
-      te: "Zonited మరియు జోనిటి అంటే ఏమిటి?",
-      kn: "Zonited ಮತ್ತು ಜೋನಿಟಿ ಎಂದರೇನು?",
+      en: "What a Zonity is",
+      te: "Zonity అంటే ఏమిటి?",
+      kn: "Zonity ಎಂದರೇನು?",
     },
     "a11y.footerNav": { en: "Site", te: "సైట్", kn: "ಸೈಟ್" },
     "a11y.lang": { en: "Language", te: "భాష", kn: "ಭಾಷೆ" },
@@ -379,9 +379,9 @@
       kn: "ಮನೆಗಳು, ಕಚೇರಿಗಳಿಗೆ — ವಿವಿಧ ಸೇವೆಗಳು, ಜೋನಿಟಿಯ ಕಾರ್ಯವಿಧಾನವೇ.",
     },
     "about.sealAlt": {
-      en: "Zonited mark — people connected as a Z",
-      te: "Zonited చిహ్నం — Zగా కలిసిన ప్రజలు",
-      kn: "Zonited ಚಿಹ್ನೆ — Z ಆಗಿ ಕೂಡಿದ ಜನರು",
+      en: "Zonity mark — people connected as a Z",
+      te: "Zonity చిహ్నం — Zగా కలిసిన ప్రజలు",
+      kn: "Zonity ಚಿಹ್ನೆ — Z ಆಗಿ ಕೂಡಿದ ಜನರು",
     },
     "about.sealLine": {
       en: "Connecting people and businesses around you.",

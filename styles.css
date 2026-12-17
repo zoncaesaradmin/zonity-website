@@ -1,5 +1,5 @@
 :root {
-  /* Brand palette — see brand/zonited-brand-colors.md */
+  /* Brand palette — see brand/zonity-brand-colors.md */
   --brand-burgundy: #7f1d3d;
   --brand-fresh-sage: #83ad8b;
   --brand-cream: #fff9f1;
@@ -398,7 +398,7 @@ html[lang="kn"] .benefit-hero-copy h1 {
   .benefit-hero-image { transform: none; }
 }
 
-/* —— Definition bands (Zonited / Zonity) —— */
+/* —— Definition bands —— */
 .platform-band {
   margin-top: 16px;
   padding: 26px 32px;
@@ -779,10 +779,6 @@ h1 {
 }
 .footer-legal p {
   margin: 0;
-}
-.footer-brand-note {
-  font-size: 0.78rem;
-  line-height: 1.35;
 }
 .site-footer {
   display: flex;
