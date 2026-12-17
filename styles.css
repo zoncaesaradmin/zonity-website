@@ -865,13 +865,20 @@ h1 {
 }
 .developer-card .kit-download {
   padding: 10px 16px;
+  border: 2px solid transparent;
   border-radius: var(--radius-md);
   background: var(--action-deep-sage);
   color: var(--text-inverse);
   font-weight: 700;
   text-decoration: none;
 }
-.developer-card .kit-download:hover { text-decoration: underline; }
+.developer-card .kit-download:hover { text-decoration: none; }
+.developer-card .kit-download-alt {
+  background: var(--surface-default);
+  color: var(--action-deep-sage);
+  border-color: var(--action-deep-sage);
+}
+.developer-card .kit-download-alt:hover { background: var(--surface-sage); }
 .developer-card a:focus-visible {
   outline: 2px solid var(--action-deep-sage);
   outline-offset: 3px;
