@@ -1,6 +1,6 @@
 # Zonited website — improvements backlog
 
-Living backlog for the static gateway (`zonited.com`). Work through items in **bits and pieces**; do not try to finish everything in one pass.
+Living backlog for the static gateway (`zonity.in`). Work through items in **bits and pieces**; do not try to finish everything in one pass.
 
 **North star:** visual path to WhatsApp — clear and interesting **without** stacking more verbal explanation.
 

@@ -1,0 +1,6 @@
+README.md
+IMPROVEMENTS.md
+Makefile
+.gitignore
+wrangler.jsonc
+brand/

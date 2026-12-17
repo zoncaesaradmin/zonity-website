@@ -1,6 +1,6 @@
 # Zonited Website
 
-Static visual gateway for Zonited (`zonited.com`), deployed on Cloudflare Pages.
+Static visual gateway for Zonity (`zonity.in`), deployed as a Cloudflare Worker.
 
 The marketing site is **not** the product app. It explains the idea briefly, shows a services map, and sends people to WhatsApp for interest.
 
@@ -8,7 +8,7 @@ The marketing site is **not** the product app. It explains the idea briefly, sho
 
 | Surface | Role |
 |---|---|
-| `zonited.com` (this repo) | Brand gateway, diagrams, services map, outbound WhatsApp links |
+| `zonity.in` (this repo) | Brand gateway, diagrams, services map, outbound WhatsApp links |
 | WhatsApp `wa.me/918310880446` | Soft interest / D2C contact (Join / Become a provider prefilled messages) |
 | `app.zonited.com` (future) | Login, Zonity membership, per-zone enabled vs grayed services |
 
@@ -35,12 +35,14 @@ Web-served copies:
 
 Core colours: burgundy `#7F1D3D`, fresh sage `#83AD8B`, warm cream `#FFF9F1`, espresso text `#3B2C2C`, deep sage `#496D50`.
 
-## Deploy with Cloudflare Pages
+## Deploy with Cloudflare Workers
+
+`wrangler.jsonc` serves this repository as static assets and attaches `zonity.in`. The zone must already be on the same Cloudflare account. A CNAME already on `zonity.in` blocks the custom domain.
 
 1. Push this repository to GitHub.
-2. In Cloudflare, create a Pages project from that repository.
-3. Leave the build command empty and use `/` as the output directory.
-4. Attach `zonited.com` in the Pages custom-domain settings.
+2. In Cloudflare, go to **Workers & Pages** → **Create** → **GitHub**, and select this repository.
+3. Set the Worker name to `zonity-website`, the production branch to `main`, leave the build command empty, and set the deploy command to `npx wrangler deploy`.
+4. The Worker name must match `name` in `wrangler.jsonc`.
 
 ## Local preview
 
@@ -68,4 +70,4 @@ WhatsApp prefilled messages:
 
 ## Search and sharing metadata
 
-Canonical URL: `https://zonited.com/`. Keep OG/Twitter descriptions aligned with the gateway positioning when editing them.
+Canonical URL: `https://zonity.in/`. Keep OG/Twitter descriptions aligned with the gateway positioning when editing them.
