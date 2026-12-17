@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Developers | Zonity</title>
+    <meta name="description" content="Download the Zon App Kit and build a standalone mini-app for the Zon appliance." />
+    <link rel="canonical" href="https://zonity.in/developers/" />
+    <link rel="icon" href="/assets/brand/favicon-32.png" type="image/png" />
+    <meta name="theme-color" content="#fff9f1" />
+    <link rel="stylesheet" href="/styles.css?v=developers1" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div class="page-shell">
+      <header class="topbar">
+        <a class="brand" href="/" aria-label="Zonity home">
+          <img class="brand-mark" src="/assets/brand/zon-symbol-sm.png" width="512" height="512" alt="" />
+        </a>
+        <nav class="topnav" aria-label="Primary">
+          <a href="/">Home</a>
+          <a href="/developers/" aria-current="page">Developers</a>
+        </nav>
+      </header>
+
+      <main id="main" class="legal-page">
+        <article class="legal-card developer-card">
+          <h1>Build a Zon mini-app</h1>
+          <p>The Zon App Kit includes a starter manifest, API contracts, a validator, and a local fixture gateway for testing customer or provider sessions.</p>
+          <div class="kit-downloads">
+            <a class="kit-download" href="/downloads/zon-app-kit/1.0.0/zon-app-kit-v1.tar.gz" download>Download Zon App Kit 1.0.0</a>
+            <a href="/downloads/zon-app-kit/1.0.0/zon-app-kit-v1.tar.gz.sha256" download>SHA-256 checksum</a>
+          </div>
+
+          <h2>1. Verify and unpack</h2>
+          <p>Save both downloads in the same directory and run these commands there.</p>
+          <pre><code>shasum -a 256 -c zon-app-kit-v1.tar.gz.sha256 &amp;&amp;
+  tar -xzf zon-app-kit-v1.tar.gz</code></pre>
+          <p>On Linux, you can use <code>sha256sum -c zon-app-kit-v1.tar.gz.sha256</code> to verify the archive.</p>
+
+          <h2>2. Build and test locally</h2>
+          <p>Open <code>zon-app-kit-v1/README.md</code> for the walkthrough. The kit uses Node.js 22 or later. The example also uses Go 1.22 or later, curl, and Podman with a running Linux engine.</p>
+          <p>Validate the starter, then run your app behind the fixture gateway and test session authorization and account isolation.</p>
+
+          <h2>3. Prepare a submission</h2>
+          <p>Confirm your app ID, runtime UID/GID, and target appliance release and architecture with the Zon maintainers. Send them the release descriptor, OCI image archive, and OpenAPI document, along with the matching source revision, build instructions, and test results.</p>
+        </article>
+      </main>
+
+      <footer class="site-footer">
+        <div class="footer-legal"><p>© Zonity</p></div>
+        <nav class="footer-meta" aria-label="Site">
+          <a href="/">Home</a>
+          <a href="/privacy">Privacy</a>
+        </nav>
+      </footer>
+    </div>
+  </body>
+</html>

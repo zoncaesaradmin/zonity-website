@@ -856,6 +856,34 @@ h1 {
   text-underline-offset: 3px;
 }
 
+.kit-downloads {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px 18px;
+  margin: 20px 0 0;
+}
+.developer-card .kit-download {
+  padding: 10px 16px;
+  border-radius: var(--radius-md);
+  background: var(--action-deep-sage);
+  color: var(--text-inverse);
+  font-weight: 700;
+  text-decoration: none;
+}
+.developer-card .kit-download:hover { text-decoration: underline; }
+.developer-card a:focus-visible {
+  outline: 2px solid var(--action-deep-sage);
+  outline-offset: 3px;
+}
+.developer-card pre {
+  padding: 12px 14px;
+  overflow-x: auto;
+  border-radius: var(--radius-md);
+  background: var(--surface-sage);
+}
+.developer-card p code { overflow-wrap: anywhere; }
+
 @media (max-width: 860px) {
   /* Compact topbar: mark + Services/About + language chip */
   .topbar {

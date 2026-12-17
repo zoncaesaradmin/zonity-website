@@ -394,6 +394,7 @@
       te: "ఇప్పటికే జోనిటిలో ఉన్నారా? యాప్ తెరవండి",
       kn: "ಈಗಾಗಲೇ ಜೋನಿಟಿಯಲ್ಲಿದ್ದೀರಾ? ಆಪ್ ತೆರೆಯಿರಿ",
     },
+    "footer.developers": { en: "Developers", te: "డెవలపర్లు", kn: "ಡೆವಲಪರ್‌ಗಳು" },
     "footer.privacy": { en: "Privacy", te: "గోప్యత", kn: "ಗೌಪ్యತೆ" },
   };
 })(typeof window !== "undefined" ? window : globalThis);
