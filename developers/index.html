@@ -26,10 +26,10 @@
       <main id="main" class="legal-page">
         <article class="legal-card developer-card">
           <h1>Build a Zonapp</h1>
-          <p>A Zonapp is a mini-app built for the Zonited platform. The kit includes a starter manifest, API contracts, a validator, and a local gateway for testing customer or provider sessions.</p>
+          <p>A Zonapp is a mini-app built for the Zonited platform. The kit includes a single-file OpenAPI starter, platform API contracts, a validator, and a local gateway for testing customer or provider sessions.</p>
           <div class="kit-downloads">
-            <a class="kit-download" href="/downloads/zonapp-kit/1.0.2/zonapp-kit-v1.tar.gz" download>Download Zonapp Kit 1.0.2</a>
-            <a class="kit-download kit-download-alt" href="/downloads/zonapp-kit/1.0.2/zonapp-kit-v1.tar.gz.sha256" download>SHA-256 checksum</a>
+            <a class="kit-download" href="/downloads/zonapp-kit/1.0.3/zonapp-kit-v1.tar.gz" download>Download Zonapp Kit 1.0.3</a>
+            <a class="kit-download kit-download-alt" href="/downloads/zonapp-kit/1.0.3/zonapp-kit-v1.tar.gz.sha256" download>SHA-256 checksum</a>
           </div>
 
           <h2>1. Verify and unpack</h2>
@@ -40,7 +40,7 @@
 
           <h2>2. Build and test locally</h2>
           <p>Open <code>zonapp-kit-v1/README.md</code> for the walkthrough. Node.js 22 or later runs the kit tools. The example uses Go 1.22 or later and the included <code>miniapp/sdk</code> source, curl for HTTP checks, and Podman with a running Linux engine to build the image. You can write your own app in any language that produces a compatible Linux container.</p>
-          <p>Validate the starter manifest and API contract, then use the local gateway to test which sessions can access your app and whether each account can access only its own data.</p>
+          <p>The starter defines the API and app metadata in <code>openapi.json</code>. Validate that file, then use the local gateway to test which sessions can access your app and whether each account can access only its own data.</p>
 
           <h2>3. Prepare a submission</h2>
           <p>Confirm your app ID, runtime UID/GID, and target appliance release and architecture with the Zon maintainers. Send them the release descriptor, OCI image archive, and OpenAPI document, along with the matching source revision, build instructions, and test results.</p>
