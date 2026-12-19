@@ -62,12 +62,12 @@ or later.
 
 ```sh
 export ZON_WS="$HOME/ws"
-npm ci --prefix "$ZON_WS/appliance-code/services/controlplane-ui"
 bash "$ZON_WS/appliance-release/scripts/release-zonapp-kit.sh"
 ```
 
 The command uses the committed version or an explicit `--version` override.
-It runs `make stage-app-kit`, verifies the archive and checksum under
+For a new archive, it installs the locked npm dependencies and runs
+`make stage-app-kit`. It verifies the archive and checksum under
 `downloads/zonapp-kit/<version>/`, updates `developers/index.html`, and
 refreshes `$ZON_WS/zonapp-kit` from the same archive. Review and commit the page
 and both downloads for the normal Cloudflare deploy. Record the source commit
