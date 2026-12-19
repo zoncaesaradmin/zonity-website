@@ -34,7 +34,7 @@ stage-app-kit:
 	fi; \
 	stage=$$(mktemp -d); \
 	trap 'rm -rf "$$stage"' EXIT; \
-	$(MAKE) -C ../appliance-code mini-app-kit OUT_DIR="$$stage/$$version"; \
+	$(MAKE) -C ../appliance-code mini-app-kit OUT_DIR="$$stage/$$version" KIT_VERSION="$$version" KIT_SOURCE_COMMIT="$(KIT_SOURCE_COMMIT)"; \
 	archive=zonapp-kit-v1.tar.gz; \
 	(cd "$$stage/$$version" && shasum -a 256 "$$archive" > "$$archive.sha256"); \
 	mkdir -p "$$downloads"; \

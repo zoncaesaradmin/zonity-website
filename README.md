@@ -54,20 +54,21 @@ Binds to all interfaces (`0.0.0.0:8000`), so you can open `http://localhost:8000
 
 ## Publish a Zonapp developer kit
 
-Check out the `appliance-code` revision you want to distribute in the adjacent
-`../appliance-code` directory. Install its kit build dependencies with Node.js
-22 or newer, then stage a new version from the website checkout.
+Keep this checkout beside `appliance-code` and `appliance-release`. Commit
+the kit changes and `mini-apps/kit/VERSION` in `appliance-code`, then stage the
+kit with Node.js 22 or later.
 
 ```sh
 npm ci --prefix ../appliance-code/services/controlplane-ui
-make stage-app-kit KIT_VERSION=1.0.1
+bash ../appliance-release/scripts/release-zonapp-kit.sh
 ```
 
-The target uses `shasum` to stage the archive and checksum under
-`downloads/zonapp-kit/<version>/`. For each update, choose a new version directory
-and update the links and version on `developers/index.html`. Commit the page and
-both files in the website PR and record the `appliance-code` commit in the PR
-description. The normal Cloudflare deploy publishes the reviewed files.
+The command uses the committed version or an explicit `--version` override.
+It runs `make stage-app-kit`, verifies the archive and checksum under
+`downloads/zonapp-kit/<version>/`, updates `developers/index.html`, and
+refreshes the adjacent `zonapp-kit` directory from the same archive. Review
+and commit the page and both downloads for the normal Cloudflare deploy.
+Record the source commit from `../zonapp-kit/RELEASE.json` in the website PR.
 
 ## Improvements backlog
 
