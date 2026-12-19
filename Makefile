@@ -10,7 +10,7 @@ help:
 	@echo "Targets:"
 	@echo "  serve  - preview on all interfaces (localhost + LAN) port $(PORT)"
 	@echo "  clean  - remove build output and local junk"
-	@echo "  stage-app-kit KIT_VERSION=1.0.1 - build and stage a versioned Zonapp kit"
+	@echo "  stage-app-kit KIT_VERSION=1.0.1 - build and stage a versioned Zonapp kit (requires ZON_WS)"
 
 serve:
 	@echo "Serving on http://localhost:$(PORT)/ (and LAN)"
@@ -24,6 +24,14 @@ clean:
 
 stage-app-kit:
 	@set -eu; \
+	case "$${ZON_WS:-}" in \
+		/*) ;; \
+		*) echo 'Set ZON_WS to an absolute workspace directory, such as export ZON_WS="$$HOME/ws"' >&2; exit 2 ;; \
+	esac; \
+	code_dir="$$ZON_WS/appliance-code"; \
+	if [ ! -d "$$code_dir" ]; then \
+		echo "Missing appliance-code checkout under ZON_WS: $$code_dir" >&2; exit 2; \
+	fi; \
 	version=$$(printf '%s\n' "$$KIT_VERSION" | grep -m 1 -Ex '(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)\.(0|[1-9][0-9]*)' || true); \
 	if [ -z "$$version" ] || [ "$$version" != "$$KIT_VERSION" ]; then \
 		echo 'Set KIT_VERSION to a release version such as 1.0.1' >&2; exit 2; \
@@ -34,7 +42,7 @@ stage-app-kit:
 	fi; \
 	stage=$$(mktemp -d); \
 	trap 'rm -rf "$$stage"' EXIT; \
-	$(MAKE) -C ../appliance-code mini-app-kit OUT_DIR="$$stage/$$version" KIT_VERSION="$$version" KIT_SOURCE_COMMIT="$(KIT_SOURCE_COMMIT)"; \
+	$(MAKE) -C "$$code_dir" mini-app-kit OUT_DIR="$$stage/$$version" KIT_VERSION="$$version" KIT_SOURCE_COMMIT="$(KIT_SOURCE_COMMIT)"; \
 	archive=zonapp-kit-v1.tar.gz; \
 	(cd "$$stage/$$version" && shasum -a 256 "$$archive" > "$$archive.sha256"); \
 	mkdir -p "$$downloads"; \
