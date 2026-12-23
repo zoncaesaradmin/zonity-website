@@ -229,30 +229,36 @@
     },
 
     "services.fruits.label": {
-      en: "Fresh fruits & vegetables",
-      te: "తాజా పండ్లు & కూరగాయలు",
-      kn: "ತಾಜಾ ಹಣ್ಣುಗಳು & ತರಕಾರಿಗಳು",
+      en: "Fresh fruits & flowers",
+      te: "తాజా పండ్లు & పూలు",
+      kn: "ತಾಜಾ ಹಣ್ಣುಗಳು & ಹೂವುಗಳು",
     },
     "services.fruits.tip": {
-      en: "Order fresh fruits and vegetables from outside vendors into scheduled delivery windows for your Zonity.",
-      te: "మీ జోనిటికి నిర్ణీత డెలివరీ సమయాల్లో బయటి విక్రేతల నుండి తాజా పండ్లు, కూరగాయలు ఆర్డర్ చేయండి.",
-      kn: "ನಿಮ್ಮ ಜೋನಿಟಿಗೆ ನಿಗದಿತ ಡೆಲಿವರಿ ಸಮಯಗಳಲ್ಲಿ ಹೊರಗಿನ ಮಾರಾಟಗಾರರಿಂದ ತಾಜಾ ಹಣ್ಣುಗಳು, ತರಕಾರಿಗಳನ್ನು ಆರ್ಡರ್ ಮಾಡಿ.",
+      en: "Order fresh fruits and flowers from outside vendors into scheduled delivery windows for your Zonity.",
+      te: "మీ జోనిటికి నిర్ణీత డెలివరీ సమయాల్లో బయటి విక్రేతల నుండి తాజా పండ్లు, పూలు ఆర్డర్ చేయండి.",
+      kn: "ನಿಮ್ಮ ಜೋನಿಟಿಗೆ ನಿಗದಿತ ಡೆಲಿವರಿ ಸಮಯಗಳಲ್ಲಿ ಹೊರಗಿನ ಮಾರಾಟಗಾರರಿಂದ ತಾಜಾ ಹಣ್ಣುಗಳು, ಹೂವುಗಳನ್ನು ಆರ್ಡರ್ ಮಾಡಿ.",
     },
     "services.grocery.label": {
-      en: "Grocery delivery",
-      te: "కిరాణా డెలివరీ",
-      kn: "ಕಿರಾಣಿ ಡೆಲಿವರಿ",
+      en: "Monthly kirana",
+      te: "నెలవారీ కిరాణా",
+      kn: "ಮಾಸಿಕ ಕಿರಾಣಿ",
     },
     "services.grocery.tip": {
-      en: "Get grocery orders delivered to your Zonity on a clear schedule from providers who serve your area.",
-      te: "మీ ప్రాంతానికి సేవలందించే ప్రొవైడర్ల నుండి స్పష్టమైన షెడ్యూల్‌తో మీ జోనిటికి కిరాణా డెలివరీ పొందండి.",
-      kn: "ನಿಮ್ಮ ಪ್ರದೇಶಕ್ಕೆ ಸೇವೆ ನೀಡುವ ಪ್ರೊವೈಡರ್‌ಗಳಿಂದ ಸ್ಪಷ್ಟ ವೇಳಾಪಟ್ಟಿಯೊಂದಿಗೆ ನಿಮ್ಮ ಜೋನಿಟಿಗೆ ಕಿರಾಣಿ ಡೆಲಿವರಿ ಪಡೆಯಿರಿ.",
+      en: "Place a monthly kirana order for your Zonity and receive it on a clear schedule from providers who serve your area.",
+      te: "మీ జోనిటి కోసం నెలవారీ కిరాణా ఆర్డర్ పెట్టండి, మీ ప్రాంతానికి సేవలందించే ప్రొవైడర్ల నుండి స్పష్టమైన షెడ్యూల్‌తో పొందండి.",
+      kn: "ನಿಮ್ಮ ಜೋನಿಟಿಗಾಗಿ ಮಾಸಿಕ ಕಿರಾಣಿ ಆರ್ಡರ್ ಮಾಡಿ, ನಿಮ್ಮ ಪ್ರದೇಶಕ್ಕೆ ಸೇವೆ ನೀಡುವ ಪ್ರೊವೈಡರ್‌ಗಳಿಂದ ಸ್ಪಷ್ಟ ವೇಳಾಪಟ್ಟಿಯೊಂದಿಗೆ ಪಡೆಯಿರಿ.",
     },
     "services.laundry.label": { en: "Laundry", te: "లాండ్రీ", kn: "ಲಾಂಡ್ರಿ" },
     "services.laundry.tip": {
       en: "Book scheduled laundry pickup and drop-off through providers who collect from and return to your Zonity.",
       te: "మీ జోనిటి నుండి తీసుకుని తిరిగి అందించే ప్రొవైడర్ల ద్వారా షెడ్యూల్ లాండ్రీ పికప్/డ్రాప్ బుక్ చేయండి.",
       kn: "ನಿಮ್ಮ ಜೋನಿಟಿಯಿಂದ ತೆಗೆದುಕೊಂಡು ಹಿಂದಿರುಗಿಸುವ ಪ್ರೊವೈಡರ್‌ಗಳ ಮೂಲಕ ನಿಗದಿತ ಲಾಂಡ್ರಿ ಪಿಕಪ್/ಡ್ರಾಪ್ ಬುಕ್ ಮಾಡಿ.",
+    },
+    "services.ironing.label": { en: "Ironing", te: "ఇస్త్రీ", kn: "ಇಸ್ತ್ರಿ" },
+    "services.ironing.tip": {
+      en: "Book ironing pickup and return through providers who collect from and return to your Zonity.",
+      te: "మీ జోనిటి నుండి తీసుకుని తిరిగి అందించే ప్రొవైడర్ల ద్వారా ఇస్త్రీ పికప్/రిటర్న్ బుక్ చేయండి.",
+      kn: "ನಿಮ್ಮ ಜೋನಿಟಿಯಿಂದ ತೆಗೆದುಕೊಂಡು ಹಿಂದಿರುಗಿಸುವ ಪ್ರೊವೈಡರ್‌ಗಳ ಮೂಲಕ ಇಸ್ತ್ರಿ ಪಿಕಪ್/ರಿಟರ್ನ್ ಬುಕ್ ಮಾಡಿ.",
     },
     "services.waterCan.label": {
       en: "Water can delivery",
